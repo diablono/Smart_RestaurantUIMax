@@ -1,0 +1,3 @@
+/target/
+/payment-sidecar/node_modules/
+/payment-sidecar/.env
